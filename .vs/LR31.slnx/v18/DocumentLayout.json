@@ -1,0 +1,306 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ww\\source\\repos\\LR31\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0E2BE8EE-53D2-4AF6-A4F7-1A16BF067FCB}|LR31\\LR31.csproj|c:\\users\\ww\\source\\repos\\lr31\\lr31\\tours.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E2BE8EE-53D2-4AF6-A4F7-1A16BF067FCB}|LR31\\LR31.csproj|solutionrelative:lr31\\tours.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E2BE8EE-53D2-4AF6-A4F7-1A16BF067FCB}|LR31\\LR31.csproj|c:\\users\\ww\\source\\repos\\lr31\\lr31\\tourgroups.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E2BE8EE-53D2-4AF6-A4F7-1A16BF067FCB}|LR31\\LR31.csproj|solutionrelative:lr31\\tourgroups.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E2BE8EE-53D2-4AF6-A4F7-1A16BF067FCB}|LR31\\LR31.csproj|c:\\users\\ww\\source\\repos\\lr31\\lr31\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{0E2BE8EE-53D2-4AF6-A4F7-1A16BF067FCB}|LR31\\LR31.csproj|solutionrelative:lr31\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E2BE8EE-53D2-4AF6-A4F7-1A16BF067FCB}|LR31\\LR31.csproj|c:\\users\\ww\\source\\repos\\lr31\\lr31\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E2BE8EE-53D2-4AF6-A4F7-1A16BF067FCB}|LR31\\LR31.csproj|solutionrelative:lr31\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E2BE8EE-53D2-4AF6-A4F7-1A16BF067FCB}|LR31\\LR31.csproj|C:\\Users\\ww\\source\\repos\\LR31\\lr31\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{0E2BE8EE-53D2-4AF6-A4F7-1A16BF067FCB}|LR31\\LR31.csproj|solutionrelative:lr31\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E2BE8EE-53D2-4AF6-A4F7-1A16BF067FCB}|LR31\\LR31.csproj|c:\\users\\ww\\source\\repos\\lr31\\lr31\\salesrecords.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E2BE8EE-53D2-4AF6-A4F7-1A16BF067FCB}|LR31\\LR31.csproj|solutionrelative:lr31\\salesrecords.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E2BE8EE-53D2-4AF6-A4F7-1A16BF067FCB}|LR31\\LR31.csproj|c:\\users\\ww\\source\\repos\\lr31\\lr31\\salesrecorddialog.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{0E2BE8EE-53D2-4AF6-A4F7-1A16BF067FCB}|LR31\\LR31.csproj|solutionrelative:lr31\\salesrecorddialog.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E2BE8EE-53D2-4AF6-A4F7-1A16BF067FCB}|LR31\\LR31.csproj|c:\\users\\ww\\source\\repos\\lr31\\lr31\\salesrecorddialog.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E2BE8EE-53D2-4AF6-A4F7-1A16BF067FCB}|LR31\\LR31.csproj|solutionrelative:lr31\\salesrecorddialog.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E2BE8EE-53D2-4AF6-A4F7-1A16BF067FCB}|LR31\\LR31.csproj|c:\\users\\ww\\source\\repos\\lr31\\lr31\\hoteldialog.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E2BE8EE-53D2-4AF6-A4F7-1A16BF067FCB}|LR31\\LR31.csproj|solutionrelative:lr31\\hoteldialog.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E2BE8EE-53D2-4AF6-A4F7-1A16BF067FCB}|LR31\\LR31.csproj|c:\\users\\ww\\source\\repos\\lr31\\lr31\\hoteldialog.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{0E2BE8EE-53D2-4AF6-A4F7-1A16BF067FCB}|LR31\\LR31.csproj|solutionrelative:lr31\\hoteldialog.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E2BE8EE-53D2-4AF6-A4F7-1A16BF067FCB}|LR31\\LR31.csproj|c:\\users\\ww\\source\\repos\\lr31\\lr31\\tourgroupdialog.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E2BE8EE-53D2-4AF6-A4F7-1A16BF067FCB}|LR31\\LR31.csproj|solutionrelative:lr31\\tourgroupdialog.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E2BE8EE-53D2-4AF6-A4F7-1A16BF067FCB}|LR31\\LR31.csproj|c:\\users\\ww\\source\\repos\\lr31\\lr31\\tourgroupdialog.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{0E2BE8EE-53D2-4AF6-A4F7-1A16BF067FCB}|LR31\\LR31.csproj|solutionrelative:lr31\\tourgroupdialog.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E2BE8EE-53D2-4AF6-A4F7-1A16BF067FCB}|LR31\\LR31.csproj|c:\\users\\ww\\source\\repos\\lr31\\lr31\\tourdialog.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E2BE8EE-53D2-4AF6-A4F7-1A16BF067FCB}|LR31\\LR31.csproj|solutionrelative:lr31\\tourdialog.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E2BE8EE-53D2-4AF6-A4F7-1A16BF067FCB}|LR31\\LR31.csproj|c:\\users\\ww\\source\\repos\\lr31\\lr31\\tourdialog.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{0E2BE8EE-53D2-4AF6-A4F7-1A16BF067FCB}|LR31\\LR31.csproj|solutionrelative:lr31\\tourdialog.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E2BE8EE-53D2-4AF6-A4F7-1A16BF067FCB}|LR31\\LR31.csproj|c:\\users\\ww\\source\\repos\\lr31\\lr31\\touristdialog.xaml.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E2BE8EE-53D2-4AF6-A4F7-1A16BF067FCB}|LR31\\LR31.csproj|solutionrelative:lr31\\touristdialog.xaml.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E2BE8EE-53D2-4AF6-A4F7-1A16BF067FCB}|LR31\\LR31.csproj|c:\\users\\ww\\source\\repos\\lr31\\lr31\\touristdialog.xaml.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{0E2BE8EE-53D2-4AF6-A4F7-1A16BF067FCB}|LR31\\LR31.csproj|solutionrelative:lr31\\touristdialog.xaml.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E2BE8EE-53D2-4AF6-A4F7-1A16BF067FCB}|LR31\\LR31.csproj|C:\\Users\\ww\\source\\repos\\LR31\\lr31\\model1.edmx||{C99AEA30-8E36-4515-B76F-496F5A48A6AA}|",
+      "RelativeMoniker": "D:0:0:{0E2BE8EE-53D2-4AF6-A4F7-1A16BF067FCB}|LR31\\LR31.csproj|solutionrelative:lr31\\model1.edmx||{C99AEA30-8E36-4515-B76F-496F5A48A6AA}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 10,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "App.config",
+              "DocumentMoniker": "C:\\Users\\ww\\source\\repos\\LR31\\LR31\\App.config",
+              "RelativeDocumentMoniker": "LR31\\App.config",
+              "ToolTip": "C:\\Users\\ww\\source\\repos\\LR31\\LR31\\App.config",
+              "RelativeToolTip": "LR31\\App.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2026-06-13T14:58:41.251Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "SalesRecords.cs",
+              "DocumentMoniker": "C:\\Users\\ww\\source\\repos\\LR31\\LR31\\SalesRecords.cs",
+              "RelativeDocumentMoniker": "LR31\\SalesRecords.cs",
+              "ToolTip": "C:\\Users\\ww\\source\\repos\\LR31\\LR31\\SalesRecords.cs",
+              "RelativeToolTip": "LR31\\SalesRecords.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-13T14:43:55.332Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "TourGroups.cs",
+              "DocumentMoniker": "C:\\Users\\ww\\source\\repos\\LR31\\LR31\\TourGroups.cs",
+              "RelativeDocumentMoniker": "LR31\\TourGroups.cs",
+              "ToolTip": "C:\\Users\\ww\\source\\repos\\LR31\\LR31\\TourGroups.cs",
+              "RelativeToolTip": "LR31\\TourGroups.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-13T14:43:51.928Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Tours.cs",
+              "DocumentMoniker": "C:\\Users\\ww\\source\\repos\\LR31\\LR31\\Tours.cs",
+              "RelativeDocumentMoniker": "LR31\\Tours.cs",
+              "ToolTip": "C:\\Users\\ww\\source\\repos\\LR31\\LR31\\Tours.cs",
+              "RelativeToolTip": "LR31\\Tours.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAwwB0AAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-13T14:42:18.453Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\ww\\source\\repos\\LR31\\LR31\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "LR31\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\ww\\source\\repos\\LR31\\LR31\\MainWindow.xaml",
+              "RelativeToolTip": "LR31\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-06-09T22:15:52.53Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\ww\\source\\repos\\LR31\\LR31\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "LR31\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\ww\\source\\repos\\LR31\\LR31\\MainWindow.xaml.cs",
+              "RelativeToolTip": "LR31\\MainWindow.xaml.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAADwvzoAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-09T22:15:10.47Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "SalesRecordDialog.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\ww\\source\\repos\\LR31\\LR31\\SalesRecordDialog.xaml.cs",
+              "RelativeDocumentMoniker": "LR31\\SalesRecordDialog.xaml.cs",
+              "ToolTip": "C:\\Users\\ww\\source\\repos\\LR31\\LR31\\SalesRecordDialog.xaml.cs",
+              "RelativeToolTip": "LR31\\SalesRecordDialog.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-13T14:20:41.055Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "SalesRecordDialog.xaml",
+              "DocumentMoniker": "C:\\Users\\ww\\source\\repos\\LR31\\LR31\\SalesRecordDialog.xaml",
+              "RelativeDocumentMoniker": "LR31\\SalesRecordDialog.xaml",
+              "ToolTip": "C:\\Users\\ww\\source\\repos\\LR31\\LR31\\SalesRecordDialog.xaml",
+              "RelativeToolTip": "LR31\\SalesRecordDialog.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-06-13T14:20:08.332Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "HotelDialog.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\ww\\source\\repos\\LR31\\LR31\\HotelDialog.xaml.cs",
+              "RelativeDocumentMoniker": "LR31\\HotelDialog.xaml.cs",
+              "ToolTip": "C:\\Users\\ww\\source\\repos\\LR31\\LR31\\HotelDialog.xaml.cs",
+              "RelativeToolTip": "LR31\\HotelDialog.xaml.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAAAAEQAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-13T14:19:49.683Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "HotelDialog.xaml",
+              "DocumentMoniker": "C:\\Users\\ww\\source\\repos\\LR31\\LR31\\HotelDialog.xaml",
+              "RelativeDocumentMoniker": "LR31\\HotelDialog.xaml",
+              "ToolTip": "C:\\Users\\ww\\source\\repos\\LR31\\LR31\\HotelDialog.xaml",
+              "RelativeToolTip": "LR31\\HotelDialog.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-06-13T14:19:19.758Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "TourGroupDialog.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\ww\\source\\repos\\LR31\\LR31\\TourGroupDialog.xaml.cs",
+              "RelativeDocumentMoniker": "LR31\\TourGroupDialog.xaml.cs",
+              "ToolTip": "C:\\Users\\ww\\source\\repos\\LR31\\LR31\\TourGroupDialog.xaml.cs",
+              "RelativeToolTip": "LR31\\TourGroupDialog.xaml.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAAAAEUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-13T14:18:51.783Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "TourGroupDialog.xaml",
+              "DocumentMoniker": "C:\\Users\\ww\\source\\repos\\LR31\\LR31\\TourGroupDialog.xaml",
+              "RelativeDocumentMoniker": "LR31\\TourGroupDialog.xaml",
+              "ToolTip": "C:\\Users\\ww\\source\\repos\\LR31\\LR31\\TourGroupDialog.xaml",
+              "RelativeToolTip": "LR31\\TourGroupDialog.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-06-13T14:18:17.003Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "TourDialog.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\ww\\source\\repos\\LR31\\LR31\\TourDialog.xaml.cs",
+              "RelativeDocumentMoniker": "LR31\\TourDialog.xaml.cs",
+              "ToolTip": "C:\\Users\\ww\\source\\repos\\LR31\\LR31\\TourDialog.xaml.cs",
+              "RelativeToolTip": "LR31\\TourDialog.xaml.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAA2wEYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-13T14:17:50.999Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "TourDialog.xaml",
+              "DocumentMoniker": "C:\\Users\\ww\\source\\repos\\LR31\\LR31\\TourDialog.xaml",
+              "RelativeDocumentMoniker": "LR31\\TourDialog.xaml",
+              "ToolTip": "C:\\Users\\ww\\source\\repos\\LR31\\LR31\\TourDialog.xaml",
+              "RelativeToolTip": "LR31\\TourDialog.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-06-13T14:17:13.824Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "TouristDialog.xaml.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\ww\\source\\repos\\LR31\\LR31\\TouristDialog.xaml.xaml.cs",
+              "RelativeDocumentMoniker": "LR31\\TouristDialog.xaml.xaml.cs",
+              "ToolTip": "C:\\Users\\ww\\source\\repos\\LR31\\LR31\\TouristDialog.xaml.xaml.cs",
+              "RelativeToolTip": "LR31\\TouristDialog.xaml.xaml.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAAAAEMAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-13T14:16:01.818Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "TouristDialog.xaml.xaml",
+              "DocumentMoniker": "C:\\Users\\ww\\source\\repos\\LR31\\LR31\\TouristDialog.xaml.xaml",
+              "RelativeDocumentMoniker": "LR31\\TouristDialog.xaml.xaml",
+              "ToolTip": "C:\\Users\\ww\\source\\repos\\LR31\\LR31\\TouristDialog.xaml.xaml",
+              "RelativeToolTip": "LR31\\TouristDialog.xaml.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-06-13T14:15:24.491Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Model1.edmx [Diagram1]",
+              "DocumentMoniker": "C:\\Users\\ww\\source\\repos\\LR31\\LR31\\Model1.edmx",
+              "RelativeDocumentMoniker": "LR31\\Model1.edmx",
+              "ToolTip": "C:\\Users\\ww\\source\\repos\\LR31\\LR31\\Model1.edmx [Diagram1]",
+              "RelativeToolTip": "LR31\\Model1.edmx [Diagram1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001116|",
+              "WhenOpened": "2026-06-09T23:02:21.301Z",
+              "EditorCaption": " [Diagram1]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

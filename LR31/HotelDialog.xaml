@@ -1,0 +1,47 @@
+﻿<Window x:Class="LR31.HotelDialog"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:LR31"
+        mc:Ignorable="d"
+        Title="HotelDialog" Height="450" Width="800">
+    <Grid Margin="10">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="100"/>
+            <ColumnDefinition Width="*"/>
+        </Grid.ColumnDefinitions>
+
+        <TextBlock Text="Название:" Grid.Row="0" Grid.Column="0" VerticalAlignment="Center"/>
+        <TextBox x:Name="NameBox" Grid.Row="0" Grid.Column="1" Margin="5"/>
+
+        <TextBlock Text="Страна:" Grid.Row="1" Grid.Column="0" VerticalAlignment="Center"/>
+        <TextBox x:Name="CountryBox" Grid.Row="1" Grid.Column="1" Margin="5"/>
+
+        <TextBlock Text="Город:" Grid.Row="2" Grid.Column="0" VerticalAlignment="Center"/>
+        <TextBox x:Name="CityBox" Grid.Row="2" Grid.Column="1" Margin="5"/>
+
+        <TextBlock Text="Адрес:" Grid.Row="3" Grid.Column="0" VerticalAlignment="Center"/>
+        <TextBox x:Name="AddressBox" Grid.Row="3" Grid.Column="1" Margin="5"/>
+
+        <TextBlock Text="Вместимость:" Grid.Row="4" Grid.Column="0" VerticalAlignment="Center"/>
+        <TextBox x:Name="CapacityBox" Grid.Row="4" Grid.Column="1" Margin="5"/>
+
+        <TextBlock Text="Тип отеля:" Grid.Row="5" Grid.Column="0" VerticalAlignment="Center"/>
+        <TextBox x:Name="HotelTypeBox" Grid.Row="5" Grid.Column="1" Margin="5"/>
+
+        <StackPanel Grid.Row="6" Grid.ColumnSpan="2" Orientation="Horizontal" HorizontalAlignment="Center" Margin="0,20,0,0">
+            <Button x:Name="OkBtn" Content="OK" Click="OkBtn_Click" Width="80" Margin="5"/>
+            <Button x:Name="CancelBtn" Content="Отмена" Click="CancelBtn_Click" Width="80" Margin="5"/>
+        </StackPanel>
+    </Grid>
+</Window>

@@ -1,0 +1,172 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Schema Namespace="TourAgencyDBModel" Alias="Self" annotation:UseStrongSpatialTypes="false" xmlns:annotation="http://schemas.microsoft.com/ado/2009/02/edm/annotation" xmlns:customannotation="http://schemas.microsoft.com/ado/2013/11/edm/customannotation" xmlns="http://schemas.microsoft.com/ado/2009/11/edm">
+  <EntityType Name="GroupMembers">
+    <Key>
+      <PropertyRef Name="GroupMemberId" />
+    </Key>
+    <Property Name="GroupMemberId" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="SaleDate" Type="DateTime" Nullable="false" Precision="0" />
+    <Property Name="TouristId" Type="Int32" />
+    <Property Name="TourGroupId" Type="Int32" />
+    <Property Name="TicketPrice" Type="Decimal" Precision="10" Scale="2" Nullable="false" />
+    <NavigationProperty Name="TourGroups" Relationship="Self.FK__GroupMemb__TourG__3E52440B" FromRole="GroupMembers" ToRole="TourGroups" />
+    <NavigationProperty Name="Tourists" Relationship="Self.FK__GroupMemb__Touri__3D5E1FD2" FromRole="GroupMembers" ToRole="Tourists" />
+  </EntityType>
+  <EntityType Name="Hotels">
+    <Key>
+      <PropertyRef Name="HotelId" />
+    </Key>
+    <Property Name="HotelId" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="Name" Type="String" MaxLength="100" FixedLength="false" Unicode="true" Nullable="false" />
+    <Property Name="Country" Type="String" MaxLength="100" FixedLength="false" Unicode="true" Nullable="false" />
+    <Property Name="City" Type="String" MaxLength="100" FixedLength="false" Unicode="true" Nullable="false" />
+    <Property Name="Address" Type="String" MaxLength="200" FixedLength="false" Unicode="true" Nullable="false" />
+    <Property Name="Capacity" Type="Int32" Nullable="false" />
+    <Property Name="HotelType" Type="String" MaxLength="50" FixedLength="false" Unicode="true" Nullable="false" />
+    <NavigationProperty Name="SalesRecords" Relationship="Self.FK__SalesReco__Hotel__440B1D61" FromRole="Hotels" ToRole="SalesRecords" />
+  </EntityType>
+  <EntityType Name="SalesRecords">
+    <Key>
+      <PropertyRef Name="SalesRecordId" />
+    </Key>
+    <Property Name="SalesRecordId" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="SaleDate" Type="DateTime" Nullable="false" Precision="0" />
+    <Property Name="TourGroupId" Type="Int32" />
+    <Property Name="HotelId" Type="Int32" />
+    <Property Name="TotalCost" Type="Decimal" Precision="10" Scale="2" Nullable="false" />
+    <NavigationProperty Name="Hotels" Relationship="Self.FK__SalesReco__Hotel__440B1D61" FromRole="SalesRecords" ToRole="Hotels" />
+    <NavigationProperty Name="TourGroups" Relationship="Self.FK__SalesReco__TourG__4316F928" FromRole="SalesRecords" ToRole="TourGroups" />
+  </EntityType>
+  <EntityType Name="TourGroups">
+    <Key>
+      <PropertyRef Name="TourGroupId" />
+    </Key>
+    <Property Name="TourGroupId" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="Name" Type="String" MaxLength="100" FixedLength="false" Unicode="true" Nullable="false" />
+    <Property Name="DepartureDate" Type="DateTime" Nullable="false" Precision="0" />
+    <Property Name="ArrivalDate" Type="DateTime" Nullable="false" Precision="0" />
+    <Property Name="TourId" Type="Int32" />
+    <Property Name="TouristCount" Type="Int32" />
+    <NavigationProperty Name="GroupMembers" Relationship="Self.FK__GroupMemb__TourG__3E52440B" FromRole="TourGroups" ToRole="GroupMembers" />
+    <NavigationProperty Name="SalesRecords" Relationship="Self.FK__SalesReco__TourG__4316F928" FromRole="TourGroups" ToRole="SalesRecords" />
+    <NavigationProperty Name="Tours" Relationship="Self.FK__TourGroup__TourI__3A81B327" FromRole="TourGroups" ToRole="Tours" />
+  </EntityType>
+  <EntityType Name="Tourists">
+    <Key>
+      <PropertyRef Name="TouristId" />
+    </Key>
+    <Property Name="TouristId" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="FullName" Type="String" MaxLength="200" FixedLength="false" Unicode="true" Nullable="false" />
+    <Property Name="PassportData" Type="String" MaxLength="50" FixedLength="false" Unicode="true" Nullable="false" />
+    <Property Name="Gender" Type="String" MaxLength="10" FixedLength="false" Unicode="true" Nullable="false" />
+    <Property Name="Age" Type="Int32" Nullable="false" />
+    <Property Name="HasChildren" Type="Boolean" Nullable="false" />
+    <NavigationProperty Name="GroupMembers" Relationship="Self.FK__GroupMemb__Touri__3D5E1FD2" FromRole="Tourists" ToRole="GroupMembers" />
+  </EntityType>
+  <EntityType Name="Tours">
+    <Key>
+      <PropertyRef Name="TourId" />
+    </Key>
+    <Property Name="TourId" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="Name" Type="String" MaxLength="20" FixedLength="false" Unicode="true" Nullable="false" />
+    <Property Name="Country" Type="String" MaxLength="20" FixedLength="false" Unicode="true" Nullable="false" />
+    <Property Name="Cities" Type="String" MaxLength="20" FixedLength="false" Unicode="true" Nullable="false" />
+    <Property Name="TransportType" Type="String" MaxLength="50" FixedLength="false" Unicode="true" Nullable="false" />
+    <Property Name="MealType" Type="String" MaxLength="50" FixedLength="false" Unicode="true" Nullable="false" />
+    <Property Name="Price" Type="Decimal" Precision="10" Scale="2" Nullable="false" />
+    <Property Name="AccommodationType" Type="String" MaxLength="50" FixedLength="false" Unicode="true" Nullable="false" />
+    <NavigationProperty Name="TourGroups" Relationship="Self.FK__TourGroup__TourI__3A81B327" FromRole="Tours" ToRole="TourGroups" />
+  </EntityType>
+  <Association Name="FK__GroupMemb__TourG__3E52440B">
+    <End Role="TourGroups" Type="Self.TourGroups" Multiplicity="0..1">
+      <OnDelete Action="Cascade" />
+    </End>
+    <End Role="GroupMembers" Type="Self.GroupMembers" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="TourGroups">
+        <PropertyRef Name="TourGroupId" />
+      </Principal>
+      <Dependent Role="GroupMembers">
+        <PropertyRef Name="TourGroupId" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK__GroupMemb__Touri__3D5E1FD2">
+    <End Role="Tourists" Type="Self.Tourists" Multiplicity="0..1">
+      <OnDelete Action="Cascade" />
+    </End>
+    <End Role="GroupMembers" Type="Self.GroupMembers" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Tourists">
+        <PropertyRef Name="TouristId" />
+      </Principal>
+      <Dependent Role="GroupMembers">
+        <PropertyRef Name="TouristId" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK__SalesReco__Hotel__440B1D61">
+    <End Role="Hotels" Type="Self.Hotels" Multiplicity="0..1" />
+    <End Role="SalesRecords" Type="Self.SalesRecords" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Hotels">
+        <PropertyRef Name="HotelId" />
+      </Principal>
+      <Dependent Role="SalesRecords">
+        <PropertyRef Name="HotelId" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK__SalesReco__TourG__4316F928">
+    <End Role="TourGroups" Type="Self.TourGroups" Multiplicity="0..1" />
+    <End Role="SalesRecords" Type="Self.SalesRecords" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="TourGroups">
+        <PropertyRef Name="TourGroupId" />
+      </Principal>
+      <Dependent Role="SalesRecords">
+        <PropertyRef Name="TourGroupId" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK__TourGroup__TourI__3A81B327">
+    <End Role="Tours" Type="Self.Tours" Multiplicity="0..1" />
+    <End Role="TourGroups" Type="Self.TourGroups" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Tours">
+        <PropertyRef Name="TourId" />
+      </Principal>
+      <Dependent Role="TourGroups">
+        <PropertyRef Name="TourId" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <EntityContainer Name="TourAgencyDBEntities" annotation:LazyLoadingEnabled="true">
+    <EntitySet Name="GroupMembers" EntityType="Self.GroupMembers" />
+    <EntitySet Name="Hotels" EntityType="Self.Hotels" />
+    <EntitySet Name="SalesRecords" EntityType="Self.SalesRecords" />
+    <EntitySet Name="TourGroups" EntityType="Self.TourGroups" />
+    <EntitySet Name="Tourists" EntityType="Self.Tourists" />
+    <EntitySet Name="Tours" EntityType="Self.Tours" />
+    <AssociationSet Name="FK__GroupMemb__TourG__3E52440B" Association="Self.FK__GroupMemb__TourG__3E52440B">
+      <End Role="TourGroups" EntitySet="TourGroups" />
+      <End Role="GroupMembers" EntitySet="GroupMembers" />
+    </AssociationSet>
+    <AssociationSet Name="FK__GroupMemb__Touri__3D5E1FD2" Association="Self.FK__GroupMemb__Touri__3D5E1FD2">
+      <End Role="Tourists" EntitySet="Tourists" />
+      <End Role="GroupMembers" EntitySet="GroupMembers" />
+    </AssociationSet>
+    <AssociationSet Name="FK__SalesReco__Hotel__440B1D61" Association="Self.FK__SalesReco__Hotel__440B1D61">
+      <End Role="Hotels" EntitySet="Hotels" />
+      <End Role="SalesRecords" EntitySet="SalesRecords" />
+    </AssociationSet>
+    <AssociationSet Name="FK__SalesReco__TourG__4316F928" Association="Self.FK__SalesReco__TourG__4316F928">
+      <End Role="TourGroups" EntitySet="TourGroups" />
+      <End Role="SalesRecords" EntitySet="SalesRecords" />
+    </AssociationSet>
+    <AssociationSet Name="FK__TourGroup__TourI__3A81B327" Association="Self.FK__TourGroup__TourI__3A81B327">
+      <End Role="Tours" EntitySet="Tours" />
+      <End Role="TourGroups" EntitySet="TourGroups" />
+    </AssociationSet>
+  </EntityContainer>
+</Schema>

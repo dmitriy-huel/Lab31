@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+ <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <edmx:Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <!-- Diagram content (shape and connector positions) -->
+    <edmx:Diagrams>
+      <Diagram DiagramId="bc825aa2b59f460ea2208c08abe04a2a" Name="Diagram1">
+        <EntityTypeShape EntityType="TourAgencyDBModel.GroupMembers" Width="1.5" PointX="5.25" PointY="2.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="TourAgencyDBModel.Hotels" Width="1.5" PointX="6" PointY="7.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="TourAgencyDBModel.SalesRecords" Width="1.5" PointX="8.25" PointY="2.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="TourAgencyDBModel.TourGroups" Width="1.5" PointX="3" PointY="2.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="TourAgencyDBModel.Tourists" Width="1.5" PointX="3" PointY="7.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="TourAgencyDBModel.Tours" Width="1.5" PointX="0.75" PointY="2.5" IsExpanded="true" />
+        <AssociationConnector Association="TourAgencyDBModel.FK__GroupMemb__TourG__3E52440B" ManuallyRouted="false" />
+        <AssociationConnector Association="TourAgencyDBModel.FK__GroupMemb__Touri__3D5E1FD2" ManuallyRouted="false" />
+        <AssociationConnector Association="TourAgencyDBModel.FK__SalesReco__Hotel__440B1D61" ManuallyRouted="false" />
+        <AssociationConnector Association="TourAgencyDBModel.FK__SalesReco__TourG__4316F928" ManuallyRouted="false" />
+        <AssociationConnector Association="TourAgencyDBModel.FK__TourGroup__TourI__3A81B327" ManuallyRouted="false" />
+      </Diagram>
+    </edmx:Diagrams>
+  </edmx:Designer>
+</edmx:Edmx>
